@@ -1,0 +1,31 @@
+ .data-warning {
+            background-color: var(--warbg-color);
+            color: var(--wartext-color);
+             padding: 8px 16px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #f59e0b;
+            text-align: left;
+            font-size: 14px; 
+             box-sizing: border-box;
+             line-height: 1;
+             
+           
+        }
+
+
+        .light-mode {
+  --warbg-color: #fef3c7;
+  --wartext-color: #92400e;
+ --subtext-color: #888;
+ 
+}
+
+/* Dark Mode */
+.dark-mode {
+  --warbg-color: #2a2827;
+
+   --wartext-color: #ffffff;
+ 
+ 
+}

@@ -1,0 +1,90 @@
+ .top-risk-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+         .top-risk-table th {
+           background-color: var(--topbg-color);
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+            color: #555;
+            border-bottom: 2px solid #e9ecef;
+            font-size: 13px;
+        }
+
+          .top-risk-table td {
+            padding: 12px;
+            border-bottom: 1px solid #e9ecef;
+            font-size: 14px;
+        }
+
+        .top-risk-table tr:hover {
+            background-color: #f8f9fa;
+        }
+
+         .severity-badge {
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            display: inline-block;
+        }
+        
+        .severity-critical {
+            background-color: #fee2e2;
+            color: #dc2626;
+        }
+        
+        .severity-high {
+            background-color: #fed7aa;
+            color: #ea580c;
+        }
+        
+        .severity-medium {
+            background-color: #fef3c7;
+            color: #d97706;
+        }
+        
+        .severity-low {
+            background-color: #d1fae5;
+            color: #059669;
+        }
+
+        .top-risk-card{
+
+            background-color: white;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+
+        .top-risk-card {
+  background-color: var(--topbg-color);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.top-risk-table th, .top-risk-table td {
+  color: var(--toptext-color);
+}
+
+
+.light-mode {
+  --topbg-color: #ffffff;
+  --toptext-color: #000000;
+ --subtext-color: #888;
+ 
+}
+
+/* Dark Mode */
+.dark-mode {
+  --topbg-color: #30282f;
+
+   --toptext-color: #ffffff;
+ 
+ 
+}
+

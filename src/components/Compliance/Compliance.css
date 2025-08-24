@@ -1,0 +1,71 @@
+.risk-low {
+  color: #16a34a; /* Green */
+}
+
+.risk-medium {
+  color: #d97706; /* Amber */
+}
+
+.risk-high {
+  color: #dc2626; /* Red */
+}
+
+.readiness-container {
+  background-color: var(--combg-color);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.05);
+  margin: 20px 0;
+  
+}
+
+.readiness-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--comtext-color);
+ 
+  margin-bottom: 16px;
+}
+
+.readiness-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.readiness-card {
+  flex: 1;
+  min-width: 120px;
+  max-width: 160px;
+  background-color: #f8fafc;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.ready {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.ready-value {
+  font-size: 14px;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+light-mode {
+  --combg-color: #ffffff;
+  --comtext-color: #000000;
+ --subtext-color: #888;
+ 
+}
+
+/* Dark Mode */
+.dark-mode {
+  --combg-color: #24232a;
+
+   --comtext-color: #ffffff;
+ 
+ 
+}

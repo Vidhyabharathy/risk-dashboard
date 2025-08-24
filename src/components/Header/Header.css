@@ -1,0 +1,56 @@
+  .dashboard-header {
+      background: var(--headbg-color);
+      color: var(--headtext-color);
+      padding: 20px 40px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      text-align: left;
+      display: flex;
+      align-items: center;
+      /* push content slightly upward */
+      justify-content: space-around;
+      height: 50px;
+      /* reduced height */
+  }
+
+  .dashboard-header h1 {
+      font-size: 28px;
+      font-weight: 300;
+      margin-bottom: 5px;
+      margin-left: 0;
+      margin-right: 100px;
+      width: 500px;
+  }
+
+  .dashboard-header .subtitle {
+      font-size: 14px;
+      opacity: 0.9;
+        margin-bottom: 20px;
+  }
+
+  .header-content {
+   
+    padding-top: 5px; /* optional tweak for more upward offset */
+}
+
+button{
+
+ margin-right: 0;
+ width: 150px;
+}
+
+
+.light-mode {
+  --headbg-color: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  --headtext-color: #ffffff;
+ --subtext-color: #888;
+ 
+}
+
+/* Dark Mode */
+.dark-mode {
+  --headbg-color: #090534;
+
+   --headtext-color: #ffffff;
+ 
+ 
+}

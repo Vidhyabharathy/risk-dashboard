@@ -1,0 +1,32 @@
+.function-chart{
+
+    background-color: var(--funbg-color);
+    border-radius: 12px;
+      padding: 20px;
+  flex: 1 1 45%; /* Responsive */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  min-width: 300px;
+  color: var(--funtext-color);
+}
+
+.function-chart canvas{
+
+    max-height: 300px;
+}
+
+
+light-mode {
+  --funbg-color: #ffffff;
+  --funtext-color: #000000;
+ --subtext-color: #888;
+ 
+}
+
+/* Dark Mode */
+.dark-mode {
+  --funbg-color: #271f1f;
+
+   --funtext-color: #ffffff;
+ 
+ 
+}
